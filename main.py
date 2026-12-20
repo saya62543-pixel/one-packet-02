@@ -1,17 +1,17 @@
 """One Packet, One Genius Upgrade.
 
-Writes one original sentence (167 characters) naming the single
+Writes one original sentence (166 characters) naming the single
 best upgrade for a packet of instant noodles to /output/entry.txt:
-a spoonful of Kewpie mayo whisked with the seasoning and hot
-noodle water into a silky sauce that coats every strand.
+a beaten egg folded through the steaming noodles off the heat, so
+residual warmth sets it into silky, carbonara-like ribbons.
 """
 
 import os
 
 ENTRY = (
-    "Whisk a spoonful of Kewpie mayo with the seasoning and hot "
-    "noodle water into a silky sauce, then toss the noodles through "
-    "it until every strand gleams rich and creamy."
+    "Off the heat, fold a beaten egg through the steaming noodles "
+    "so residual warmth sets it into silky, carbonara-like ribbons "
+    "that cling glossily to every savory strand."
 )
 
 
